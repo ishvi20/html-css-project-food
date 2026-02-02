@@ -1,0 +1,101 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Foodie's Corner</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background-color: #fff7f0;
+    }header {
+  background-color: #ff6f3c;
+  color: white;
+  padding: 15px;
+  text-align: center;
+}
+
+nav {
+  background-color: #333;
+  padding: 10px;
+  text-align: center;
+}
+
+nav a {
+  color: white;
+  margin: 0 10px;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.container {
+  padding: 20px;
+}
+
+.food-card {
+  background-color: white;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  width: 250px;
+  padding: 10px;
+  margin: 10px;
+  display: inline-block;
+  vertical-align: top;
+  text-align: center;
+}
+
+.food-card img {
+  width: 100%;
+  border-radius: 6px;
+}
+
+.food-card h3 {
+  margin: 10px 0 5px;
+}
+
+.food-card p {
+  font-size: 14px;
+  color: #555;
+}
+
+footer {
+  background-color: #333;
+  color: white;
+  text-align: center;
+  padding: 10px;
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  font-size: 12px;
+}
+
+  </style>
+</head>
+<body>  <header>
+    <h1>Foodie's Corner</h1>
+    <p>Simple & Tasty Food Website</p>
+  </header>  <nav>
+    <a href="#">Home</a>
+    <a href="#">Menu</a>
+    <a href="#">About</a>
+    <a href="#">Contact</a>
+  </nav>  <div class="container">
+    <div class="food-card">
+      <img src="https://via.placeholder.com/250x150" alt="Pizza">
+      <h3>Pizza</h3>
+      <p>Cheesy and delicious pizza.</p>
+    </div><div class="food-card">
+  <img src="https://via.placeholder.com/250x150" alt="Burger">
+  <h3>Burger</h3>
+  <p>Juicy burger with fresh veggies.</p>
+</div>
+
+<div class="food-card">
+  <img src="https://via.placeholder.com/250x150" alt="Pasta">
+  <h3>Pasta</h3>
+  <p>Creamy pasta with rich flavor.</p>
+</div>
+
+  </div>  <footer>
+    © 2026 Foodie's Corner | Made with HTML & CSS
+  </footer></body>
+</html>
